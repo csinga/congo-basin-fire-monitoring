@@ -1,0 +1,27 @@
+[
+  {
+    "cell": [
+      0,
+      1
+    ],
+    "days": 2,
+    "repeat": true,
+    "peak_mw": 30,
+    "daily_peak_mw": {
+      "2016-02-05": 30,
+      "2016-02-09": 12
+    }
+  },
+  {
+    "cell": [
+      1,
+      1
+    ],
+    "days": 1,
+    "repeat": false,
+    "peak_mw": 23,
+    "daily_peak_mw": {
+      "2016-02-11": 23
+    }
+  }
+]
